@@ -26,6 +26,8 @@
 如有问题看：
 https://app.feijige.shop/
 
+带中文的三方客户端https://zhuanlan.zhihu.com/p/1905945410540896659
+
 如何使用电报 开启相关权限，请看链接视频
 
 https://www.youtube.com/watch?v=HJCyQlt9nLQ
