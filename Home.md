@@ -27,7 +27,7 @@
 https://app.feijige.shop/
 
 如果出现：
-<img width="1170" height="2532" alt="1788516027936_d" src="https://github.com/user-attachments/assets/51f22f5d-5f0c-4905-b8fc-1b04a81fad22" />
+<img width="334" height="560" alt="1788516027936_d" src="https://github.com/user-attachments/assets/51f22f5d-5f0c-4905-b8fc-1b04a81fad22" />
 
 使用三方客户端。
 带中文的三方客户端https://zhuanlan.zhihu.com/p/1905945410540896659
