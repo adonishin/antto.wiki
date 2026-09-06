@@ -13,7 +13,7 @@
 
 3、获取验证码登录: 输入号码后，点击下一步，使用浏览器打开提供的链接地址查看验证码，如图（先输入验证码，再输入 2FA 密码，即可成功登录）：
 
-<img width="1187" height="722" alt="5ba3bd8ed4496ca95fbc53cea8e6332e66a5267b1133a" src="https://github.com/user-attachments/assets/516378f5-6c42-4d5e-a308-353ac6f8b9eb" />
+<img width="550" height="300" alt="5ba3bd8ed4496ca95fbc53cea8e6332e66a5267b1133a" src="https://github.com/user-attachments/assets/516378f5-6c42-4d5e-a308-353ac6f8b9eb" />
 
 4、设置/修改两步验证: 为了确保账号安全，我们的号都提前设置了两步验证，建议最好修改我们设置的双重认证，找到隐私安全——找到两步验证——先输入2FA密码【也就是原密码】在输入需要修改的密码——下一步在输入需要修改的邮箱号。
 
@@ -35,7 +35,16 @@ https://iturrit.com/download
 
 https://zhuanlan.zhihu.com/p/1905945410540896659
 
+如果出现
+<img width="603" height="1311" alt="IMG_7641" src="https://github.com/user-attachments/assets/c49a616c-3735-4ee6-93af-1f0fd337145d" />
 
+先去登录，再打开链接获取验证码
+
+如果出现
+<img width="720" height="573" alt="IMG_7630" src="https://github.com/user-attachments/assets/e842a4e7-3dbc-456a-8e07-035e1e20f47e" />
+
+或者出现 Add Email
+则输入你的邮箱
 
 如何使用电报 开启相关权限，请看链接视频
 
