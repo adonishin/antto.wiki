@@ -27,6 +27,7 @@
 https://app.feijige.shop/
 
 如果出现：
+
 <img width="334" height="560" alt="1788516027936_d" src="https://github.com/user-attachments/assets/51f22f5d-5f0c-4905-b8fc-1b04a81fad22" />
 
 使用三方客户端。
