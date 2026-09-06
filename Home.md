@@ -4,7 +4,7 @@
 
 登录后请至少保持一个设备在线，建议两个设备，尤其换手机时，千万不要退出，后面登录的验证码会发送到当前登录设备的，否则退出后无法拿到验证码登录后果自负！
 
-1、下载安装：安卓用户可以去谷歌商店或者 https://apkpure.net/cn/search?q=telegram 这个网址下载，mac和苹果ios用户需要美区 app store下载，windows用户直接打开官网，telegram.org 即可下载安装。 苹果注册美区Apple-ID https://github.com/Alvin9999-newpac/fanqiang/wiki/iOS注册美区Apple-ID教程
+1、下载安装：安卓用户可以去谷歌商店或者 https://apkpure.net/cn/search?q=telegram 这个网址下载，mac和苹果ios用户需要外区 app store下载，windows用户直接打开官网，telegram.org 即可下载安装。 苹果注册香港区Apple-ID 选第二种方法 https://github.com/Alvin9999-newpac/fanqiang/wiki/iOS注册美区Apple-ID教程
 
 2、登录使用: 首先打开app，选择国家代码（例如，+1），然后输入你购买的号码，如图：
  
