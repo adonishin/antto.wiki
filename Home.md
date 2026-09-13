@@ -24,13 +24,13 @@
 
 <img width="320" height="700" alt="IMG_7655" src="https://github.com/user-attachments/assets/ee451239-b501-4929-b8ff-4986a340c33e" />
 
-使用三方客户端。
-带中文的三方客户端turrit 
+## 使用三方客户端登录即可。
+带中文的三方客户端turrit 下载：
 https://iturrit.com/download
 
 或者
 ime 安卓https://imem.app/download/android/apk
- iOS https://apps.apple.com/us/app/ime-ai-messenger-for-telegram/id1450480822 
+ 苹果iOS https://apps.apple.com/us/app/ime-ai-messenger-for-telegram/id1450480822 
 
 https://zhuanlan.zhihu.com/p/1905945410540896659
 
@@ -47,8 +47,8 @@ https://zhuanlan.zhihu.com/p/1905945410540896659
 <img width="320" height="700" alt="IMG_7654" src="https://github.com/user-attachments/assets/49f9e680-5a28-47cc-afd9-5e482b1269f6" />
 
 
-或者出现 Add Email
-则输入你的邮箱
+## 或者出现 Add Email
+## 则输入你的邮箱
 
 4、设置/修改两步验证: 为了确保账号安全，我们的号都提前设置了两步验证，建议最好修改我们设置的双重认证，找到隐私安全——找到两步验证——先输入2FA密码【也就是原密码】在输入需要修改的密码——下一步在输入需要修改的邮箱号。
 
