@@ -31,7 +31,7 @@ https://iturrit.com/download
 https://zhuanlan.zhihu.com/p/1905945410540896659
 
 如果出现
-<img width="603" height="1311" alt="IMG_7641" src="https://github.com/user-attachments/assets/c49a616c-3735-4ee6-93af-1f0fd337145d" />
+<img width="603" height="1011" alt="IMG_7641" src="https://github.com/user-attachments/assets/c49a616c-3735-4ee6-93af-1f0fd337145d" />
 
 先去登录，再打开链接获取验证码
 
