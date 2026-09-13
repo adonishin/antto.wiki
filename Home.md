@@ -28,10 +28,14 @@
 带中文的三方客户端turrit 
 https://iturrit.com/download
 
+或者
+ime 安卓https://imem.app/download/android/apk
+ iOS https://apps.apple.com/us/app/ime-ai-messenger-for-telegram/id1450480822 
+
 https://zhuanlan.zhihu.com/p/1905945410540896659
 
 如果出现
-<img width="603" height="1011" alt="IMG_7641" src="https://github.com/user-attachments/assets/c49a616c-3735-4ee6-93af-1f0fd337145d" />
+<img width="603" height="911" alt="IMG_7641" src="https://github.com/user-attachments/assets/c49a616c-3735-4ee6-93af-1f0fd337145d" />
 
 先去登录，再打开链接获取验证码
 
@@ -56,27 +60,6 @@ https://zhuanlan.zhihu.com/p/1905945410540896659
 
 如有问题看：
 https://app.feijige.shop/
-
-如果出现：
-
-<img width="334" height="560" alt="1788516027936_d" src="https://github.com/user-attachments/assets/51f22f5d-5f0c-4905-b8fc-1b04a81fad22" />
-
-使用三方客户端。
-带中文的三方客户端turrit 
-https://iturrit.com/download
-
-https://zhuanlan.zhihu.com/p/1905945410540896659
-
-如果出现
-<img width="603" height="1311" alt="IMG_7641" src="https://github.com/user-attachments/assets/c49a616c-3735-4ee6-93af-1f0fd337145d" />
-
-先去登录，再打开链接获取验证码
-
-如果出现
-<img width="720" height="573" alt="IMG_7630" src="https://github.com/user-attachments/assets/e842a4e7-3dbc-456a-8e07-035e1e20f47e" />
-
-或者出现 Add Email
-则输入你的邮箱
 
 如何使用电报 开启相关权限，请看链接视频
 
